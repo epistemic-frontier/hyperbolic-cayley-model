@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hyperbolic-cayley-model"
+version = "0.1.0.dev0"
+description = "Timelike rays, disk coordinates and the Hecke quarter-turn in Metamath"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = ["proof-scaffold==0.1.0"]
+
+[project.urls]
+Repository = "https://github.com/epistemic-frontier/hyperbolic-cayley-model"
+Reference = "https://hexagonmath.org/2612.01745v1"
+
+[tool.skfd]
+entry = "package.mm"
+build-dependencies = ["setmm"]
+
+[tool.skfd.dependency-sha256]
+setmm = "0bb0d48597ef21fe52ee35ff4ffe571247a184d84060e8fac7698a76ad417153"
+
+[tool.setuptools]
+packages = ["hyperbolic_cayley_model"]
+package-dir = { "hyperbolic_cayley_model" = "." }
+include-package-data = false
+
+[tool.setuptools.package-data]
+hyperbolic_cayley_model = ["pyproject.toml", "package.mm", "proofs/*.mm"]

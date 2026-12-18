@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the paper and record the exact Git commit used for the proofs."
+type: software
+title: Hyperbolic Cayley Model
+authors:
+  - family-names: Yuan
+    given-names: Mingli
+    orcid: "https://orcid.org/0000-0002-6202-5671"
+repository-code: "https://github.com/epistemic-frontier/hyperbolic-cayley-model"
+version: "0.1.0.dev0"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Yuan
+      given-names: Mingli
+      orcid: "https://orcid.org/0000-0002-6202-5671"
+  title: "The Cayley model of arithmetic expression geometry: cyclic readings and integral hyperbolic coordinates"
+  year: 2026
+  notes: "Hexagon 2612.01745v1"
+  url: "https://hexagonmath.org/2612.01745v1"

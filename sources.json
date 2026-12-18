@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "url": "https://hexagonmath.org/2612.01745v1",
+    "sections": [
+      "2.1",
+      "2.2",
+      "2.3"
+    ]
+  },
+  "set.mm": {
+    "repo": "metamath/set.mm",
+    "commit": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20",
+    "blob": "542af2fc3b93e3d0b54be42cf1ee4a41a1fc7b85",
+    "sha256": "32a75a33dc781e89c03878a0965294b71a408a632d3dfc958e435f27deaa1767",
+    "proofs": 48618,
+    "axioms": 3090,
+    "payload_sha256": "0bb0d48597ef21fe52ee35ff4ffe571247a184d84060e8fac7698a76ad417153"
+  },
+  "metamath-exe": {
+    "repo": "metamath/metamath-exe",
+    "commit": "580b4bd5ae6f2a0d746398b0033cddccba1b418b"
+  },
+  "proof-scaffold": {
+    "repo": "epistemic-frontier/proof-scaffold",
+    "version": "0.1.0",
+    "commit": "e1a59c2d5e677a918efcdc25993114df4a018fbd"
+  },
+  "origins": {
+    "parallel-postulate": "ce0b6a6e669f4dae51105e7c76a1cd24204f99f1",
+    "riemann-mapping-theorem": "c3660362848399f1b4fc29416e9463430260ca0a"
+  },
+  "ray-space": {
+    "name": "Ray-space.mm",
+    "proofs": 490,
+    "bytes": 654203,
+    "sha256": "042a7cef3721b652eaadb669b20129334596cbebd6154d24fd16abacd6f49b36"
+  },
+  "project": {
+    "bytes": 849759,
+    "sha256": "47f8ab13961263ec998c3ebc577a9dcef8764cc07e2f7e35580199aae8941559",
+    "proofs": 554,
+    "new_axioms": 0,
+    "combined_proofs": 49172,
+    "payload_sha256": "33a5ff96fe9d8a95e7b53f871bbde8ac575206e0782b861c7cdb1235ae9a47b0"
+  }
+}

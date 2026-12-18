@@ -1,0 +1,43 @@
+{
+  "all_interval_tests": 91125,
+  "congruence_classes": 120,
+  "congruence_quadruples_via_partitions": 4100625,
+  "distinct_ordered_bisector_pairs": 1980,
+  "example": {
+    "Klein": [
+      "3/2",
+      "0"
+    ],
+    "common_reading": "4/3",
+    "midpoint_ray": [
+      "2",
+      "1",
+      "0"
+    ],
+    "naive": [
+      "6",
+      "4",
+      "0"
+    ],
+    "naive_readings": [
+      "9/5",
+      "49/45"
+    ],
+    "p": [
+      "1",
+      "0",
+      "0"
+    ],
+    "q": [
+      "5",
+      "4",
+      "0"
+    ]
+  },
+  "grid_points": 45,
+  "interval_true": 4257,
+  "midpoint_checks": 2025,
+  "pairs": 2025,
+  "triples_for_loci_of_size_at_least_three": 38012,
+  "unnormalized_sum_misses": 1752
+}

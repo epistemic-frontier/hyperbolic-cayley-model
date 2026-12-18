@@ -1,0 +1,235 @@
+{
+  "combined_proofs": 49172,
+  "foundation_a_entries": 3090,
+  "modules": {
+    "proofs/affine-order.mm": 10,
+    "proofs/bisectors.mm": 10,
+    "proofs/cyclic-readings.mm": 8,
+    "proofs/disk-correspondence.mm": 54,
+    "proofs/disk-intervals.mm": 27,
+    "proofs/disk-realizations.mm": 11,
+    "proofs/klein-foundations.mm": 97,
+    "proofs/klein-metric.mm": 125,
+    "proofs/klein-model.mm": 60,
+    "proofs/klein-order.mm": 65,
+    "proofs/lorentz.mm": 9,
+    "proofs/midpoint.mm": 7,
+    "proofs/neutral-geometry.mm": 12,
+    "proofs/positive-rays.mm": 28,
+    "proofs/quarter-turn.mm": 16,
+    "proofs/tarski-transport.mm": 11,
+    "proofs/upper-dimension.mm": 4
+  },
+  "project_operations": 122930,
+  "project_proofs": 554,
+  "public": {
+    "hccycle": {
+      "conclusion_sha256": "efa2e10a42f9b05a8d7797177b7d755e6f9b8febdeb34e4c43384fbc2bdb1bf7",
+      "direct_project_dependencies": [
+        "hccycled"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/cyclic-readings.mm",
+      "project_closure_including_self": 2
+    },
+    "hcdiskupper": {
+      "conclusion_sha256": "16cb7a0d0d27742ff5250de00af087e9a08fc3f637d5d20a569eae79f35332cf",
+      "direct_project_dependencies": [
+        "hcupper",
+        "rya9",
+        "rypoincare"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/upper-dimension.mm",
+      "project_closure_including_self": 181
+    },
+    "hcfour": {
+      "conclusion_sha256": "2a9992e6aaf5ff1067e86dc25a750ab524b27ab06777eefa8f35e8cfd46205b2",
+      "direct_project_dependencies": [
+        "hciterate"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/quarter-turn.mm",
+      "project_closure_including_self": 24
+    },
+    "hckleinupper": {
+      "conclusion_sha256": "60da78ca9c675f67ca57adf79fd97d69460cf5453b85c80921cef3ad4f894c6d",
+      "direct_project_dependencies": [
+        "hcupper",
+        "rya9",
+        "ryneutraliso"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/upper-dimension.mm",
+      "project_closure_including_self": 94
+    },
+    "hcmid": {
+      "conclusion_sha256": "261a88e4f55f6599050eafe3cf171e87b8e3b7792a3fef91ec22e0883c30fa7f",
+      "direct_project_dependencies": [
+        "hcmidd"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/midpoint.mm",
+      "project_closure_including_self": 65
+    },
+    "hcpositive2": {
+      "conclusion_sha256": "8c4391a7d8cb6f253d84693f3bc8ee2d1fbcc76ee7618a4b30d109b35f1271cd",
+      "direct_project_dependencies": [
+        "hcpositive"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/lorentz.mm",
+      "project_closure_including_self": 28
+    },
+    "hcquarter": {
+      "conclusion_sha256": "e6e010c5a8b429fafbf1ce62c4aafe334dca668603fece6b9f531bb6ee830d5d",
+      "direct_project_dependencies": [
+        "hcubet",
+        "hcubij",
+        "hcucg"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/quarter-turn.mm",
+      "project_closure_including_self": 54
+    },
+    "hcrecover": {
+      "conclusion_sha256": "e630cead5ecb5d482ea4d9053b65f3c6f0447ee8ae037e6bae05f347558330a8",
+      "direct_project_dependencies": [
+        "hcrecoverd"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/cyclic-readings.mm",
+      "project_closure_including_self": 4
+    },
+    "hcupper": {
+      "conclusion_sha256": "9a822a144fd12caf2caa04f8184e67c5d923f5fd63a8de3a590e8c1ecd8b2f3c",
+      "direct_project_dependencies": [
+        "hcupperd"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/upper-dimension.mm",
+      "project_closure_including_self": 82
+    },
+    "ryconformal": {
+      "conclusion_sha256": "a9eaf930c82b8af0492b03b1bdee73eaf2222eb1555e389a67c46e8d3fa7b9fd",
+      "direct_project_dependencies": [
+        "ryconformaliso",
+        "ryfromklein"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/neutral-geometry.mm",
+      "project_closure_including_self": 429
+    },
+    "rydim": {
+      "conclusion_sha256": "547f3bef2ac6216d7a3b4c7a0cde5dd77dc1f7bcc56998a01afae0f122c6e453",
+      "direct_project_dependencies": [
+        "rylow",
+        "ryneutraliso",
+        "ryset"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/neutral-geometry.mm",
+      "project_closure_including_self": 331
+    },
+    "ryequal": {
+      "conclusion_sha256": "6ae07b334182b10d99e884c1eb130ed1e1ea897e9dca2320cb53d23a6d6cb95a",
+      "direct_project_dependencies": [
+        "ryquotient"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/positive-rays.mm",
+      "project_closure_including_self": 10
+    },
+    "rylorentz": {
+      "conclusion_sha256": "ca92f8774d4afb14b2a8e9bf675c99e2a54e731b642858f7ebb3841440090b8a",
+      "direct_project_dependencies": [
+        "rylorentzd"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/positive-rays.mm",
+      "project_closure_including_self": 8
+    },
+    "rymid": {
+      "conclusion_sha256": "68abb107c6852d86e383bb8bb794d212a77789e55417ae7db0f46526fe99f924",
+      "direct_project_dependencies": [
+        "ppmbase",
+        "ppmdist",
+        "ppmitv",
+        "rydim",
+        "rymidrule",
+        "ryneutral",
+        "ryset"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/neutral-geometry.mm",
+      "project_closure_including_self": 388
+    },
+    "ryneutral": {
+      "conclusion_sha256": "da90c36eb8f97ed1b9fbd76055282b4100be9e167108258bb1d8f43994ee55b3",
+      "direct_project_dependencies": [
+        "ryfromklein",
+        "ryneutraliso",
+        "ryset"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/neutral-geometry.mm",
+      "project_closure_including_self": 375
+    },
+    "ryneutraliso": {
+      "conclusion_sha256": "d10136c37eeef6a33182d1ddfa41f25ddcde58a9c1026b295f9ef12fafe26acc",
+      "direct_project_dependencies": [
+        "ryb",
+        "rybij",
+        "ryc"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/neutral-geometry.mm",
+      "project_closure_including_self": 41
+    },
+    "rypoincare": {
+      "conclusion_sha256": "579ce31e92931fcac97bf8564f9eccc4a0debb9ef0e380a1846497183cfbf5c6",
+      "direct_project_dependencies": [
+        "ryliftb",
+        "ryliftbij",
+        "ryliftc"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/disk-realizations.mm",
+      "project_closure_including_self": 137
+    },
+    "ryspan": {
+      "conclusion_sha256": "710a810245a7c8e8be05722747e8ba1106bf7b34b9830fb788420b053bd57846",
+      "direct_project_dependencies": [
+        "ryspand"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/positive-rays.mm",
+      "project_closure_including_self": 35
+    },
+    "ryudim": {
+      "conclusion_sha256": "bb8e3c63825760c674607a6aad2356159de57859e3a54411bc6cdbe0b290f5d7",
+      "direct_project_dependencies": [
+        "ryconformaliso",
+        "rylow"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/neutral-geometry.mm",
+      "project_closure_including_self": 385
+    },
+    "ryumid": {
+      "conclusion_sha256": "b0e454b773004e7795fd5d4f1149e4c05e0a57298e44e930d95de5f5ed252d59",
+      "direct_project_dependencies": [
+        "ppmbase",
+        "ppmdist",
+        "ppmitv",
+        "ryconformal",
+        "rymidrule",
+        "ryudim"
+      ],
+      "essential_hypotheses": 0,
+      "path": "proofs/neutral-geometry.mm",
+      "project_closure_including_self": 442
+    }
+  },
+  "sha256": "54ff21d736819f03164134eb7ada216dd93f367d8f16ffc17dd0fc982434967d"
+}

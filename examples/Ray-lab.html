@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正射线上的中点 · Cayley 模型</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#172f39;font:15px/1.65 system-ui,"Noto Sans CJK SC",sans-serif}main{max-width:1060px;margin:auto;padding:30px 36px 52px}header,.toolbar,.leg,.range,.figtitle{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header{justify-content:space-between;border-bottom:1px solid #c8cfcb;padding-bottom:18px}h1{font:600 31px/1.4 Georgia,"Noto Serif CJK SC",serif;letter-spacing:.035em;margin:6px 0}p{margin:6px 0;color:#445c64}.kicker{color:#006d69;font:600 12px ui-monospace,monospace;letter-spacing:.15em}.toolbar{gap:6px}button{border:1px solid #c2ceca;color:#22454e;background:#fffefa;border-radius:22px;padding:7px 14px;font:inherit;font-size:13px;cursor:pointer}button:hover,button[aria-pressed=true],button.action{background:#0a6263;color:white;border-color:#0a6263}button:focus-visible,input:focus-visible{outline:3px solid #d98949;outline-offset:3px}.leg{font-size:14px;gap:18px;padding:15px 0 10px}.leg b{font-family:Georgia,serif;font-size:19px;vertical-align:-1px;margin-right:5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:#fffefa;border:1px solid #d7ded8;border-radius:13px;padding:15px 19px 12px}.figtitle{justify-content:space-between}.figtitle strong{font-size:16px}.small{font-size:12px;color:#61757c}svg{width:100%;height:auto;display:block;max-height:323px;touch-action:none;user-select:none}svg text{font:italic bold 17px Georgia,serif;paint-order:stroke;stroke:#fffefa;stroke-width:5px;stroke-linejoin:round}svg circle.handle{cursor:grab}svg circle.handle:active{cursor:grabbing}.vals{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #e6eae5;padding-top:9px;font-size:13px;flex-wrap:wrap;gap:4px}output,.num{font-variant-numeric:tabular-nums;font-family:ui-monospace,"Noto Sans Mono CJK SC",monospace}.mid{color:#087866}.naive{color:#b45027}.controls{margin:16px 0 23px;padding:15px 19px 20px;border:1px solid #bdcfca;border-radius:12px;background:#e8f1ed}.range label{min-width:96px}.range input{flex:1;min-width:90px;accent-color:#086361}.range output{font-size:16px;font-weight:600}.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:13px}.stats div{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:baseline}.num{font-size:15px;justify-self:end}.stats .small{grid-column:1/-1}h2{font:600 20px "Noto Serif CJK SC",serif;margin:18px 0 8px}.math{font:italic 18px Georgia,serif}.read{border-top:1px solid #c8cfcb;margin-top:22px;padding-top:11px}.read p{font-size:14px;margin-bottom:11px}code{color:#0b6364;font-size:13px}#status{font-size:13px;font-weight:600;color:#174b50;margin-top:9px}.panel[hidden]{display:none}
+@media(max-width:720px){main{padding:18px 14px 34px}h1{font-size:25px}.grid,.stats{grid-template-columns:1fr;gap:10px}.leg{gap:12px;font-size:12px}.panel{padding:11px 14px}svg{max-height:255px}.range{gap:8px}.range button{width:100%;border-radius:6px}.num{font-size:13px}.stats div{grid-template-columns:auto 1fr}.vals{font-size:12px}.toolbar button{padding:6px 11px}}@media print{button,input{display:none}.panel,.controls{break-inside:avoid}}
+</style></head>
+<body><main>
+<header><div><div class="kicker">CAYLEY  /  RAY GEOMETRY</div><h1>两套坐标，一个中点</h1>
+<p>拖动任一圆盘中的端点，或改变第一条射线的代表元长度。</p></div>
+<div class="toolbar"><button data-case="0" aria-pressed="true">弧线</button><button data-case="1" aria-pressed="false">有理数例</button><button data-case="2" aria-pressed="false">端点重合</button><button id="reset">复位</button></div></header>
+<div class="leg"><span><b style="color:#34588e">●</b>两端 A、B</span><span class="mid"><b>●</b>中点 M</span><span class="naive"><b>◇</b>直接相加 N</span><span class="small">虚线表示欧氏弦</span></div>
+<div class="grid">
+<section class="panel"><div class="figtitle"><strong>共形圆盘</strong><span class="small">Poincaré · 半径 1</span></div><svg id="poin" viewBox="-176 -165 352 330" role="img" aria-label="共形圆盘的测地线段"></svg><div class="vals"><span class="mid">M <output id="pm"></output></span><span class="naive">N <output id="pn"></output></span></div></section>
+<section class="panel"><div class="figtitle"><strong>Klein 圆盘</strong><span class="small">高度 3 · 半径 3</span></div><svg id="klein" viewBox="-176 -165 352 330" role="img" aria-label="Klein 圆盘上对应的直线段"></svg><div class="vals"><span class="mid">M <output id="km"></output></span><span class="naive">N <output id="kn"></output></span></div></section>
+</div>
+<section class="controls">
+<div class="range"><label for="scale">正倍数 <output id="factor"></output></label><input type="range" min="-4" max="4" step="any" value="0" id="scale" aria-label="第一代表元的正缩放倍数，按对数调节"><button id="balance" class="action">让两点重合</button></div>
+<div class="stats">
+<div><strong class="mid">M 的两侧读数</strong><span class="num mid" id="dm"></span><span class="small">先归一化，再相加</span></div>
+<div><strong class="naive">N 的两侧读数</strong><span class="num naive" id="dn"></span><span class="small">直接相加，通常随正倍数而变</span></div>
+</div><div id="status" aria-live="polite"></div></section>
+<h2>哪一步需要合同关系？</h2>
+<p>两个候选点都介于 A、B 之间。合同再要求两段的读数相等，这一条件唯一确定 M。改变代表元的长度并不会改变 A、B 或 M。切换到有理数例，正倍数取 1 时，中点两侧的读数都是 4/3，直接相加的读数为 9/5 和 49/45。</p>
+<div class="read"><p>令 <span class="math">X(z) = (1 + |z|², 2 Re z, 2 Im z)</span>。本实验取 <span class="math">p = s X(A)</span> 和 <span class="math">q = 4 X(B)</span>。两个代表元如下。</p>
+<p><span class="num" id="vectors"></span></p>
+<p>记 <span class="math">L(p,q) = p₀q₀ − p₁q₁ − p₂q₂</span>，<span class="math">Q(p) = L(p,p)</span>。用 <span class="math">D(p,q) = L(p,q)² / (Q(p) Q(q))</span> 比较合同。取 <span class="math">M = [p / √Q(p) + q / √Q(q)]</span> 和 <span class="math">N = [p + q]</span>。</p>
+<p>图中用浮点数展示关系。完整重放包中的 <code>tools/examples.py</code> 作有理数复核。<code>ryspan</code>、<code>rylorentz</code> 和 <code>rymid</code> 分别证明介于、任意代表元读数和中点唯一存在。归一化相加公式的数学证明见研究札记。</p></div>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const states=[[[-.69,.18],[.39,.65]],[[0,0],[.5,0]],[[.34,-.19],[.34,-.19]]];
+let ends,active=0,drag=null;
+const norm2=([x,y])=>x*x+y*y, mult=(p,c)=>p.map(x=>c*x),add=(p,q)=>p.map((x,i)=>x+q[i]);
+const X=p=>[1+norm2(p),2*p[0],2*p[1]], L=(p,q)=>p[0]*q[0]-p[1]*q[1]-p[2]*q[2];
+const normalized=p=>mult(p,1/Math.sqrt(L(p,p))),read=(p,q)=>L(p,q)**2/(L(p,p)*L(q,q));
+const K=p=>[p[1]/p[0],p[2]/p[0]], P=p=>mult(p.slice(1),1/(p[0]+Math.sqrt(Math.max(0,L(p,p)))));
+const back=k=>mult(k,1/(1+Math.sqrt(Math.max(0,1-norm2(k)))));
+const neat=(n,k=3)=>Math.abs(n)<.5*10**(-k)?(0).toFixed(k):n.toFixed(k);
+const fmt=p=>'('+p.map(x=>neat(x)).join(', ')+')';
+const scale=$('scale');
+function draw(key,p,q,m,n){
+ const plane=key==='klein', project=plane?K:P;
+ const toPix=v=>[v[0]*151,-v[1]*151];
+ const [a,b,mid,naive]=[p,q,m,n].map(x=>toPix(project(x)));
+ const [g,h]=[K(p),K(q)];
+ const coords=Array.from({length:151},(_,i)=>{const k=add(mult(g,1-i/150),mult(h,i/150));return toPix(plane?k:back(k)).join(',')});
+ const len=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+ const move=(v,dx,dy)=>[Math.max(-157,Math.min(157,v[0]+dx)),Math.max(-148,Math.min(153,v[1]+dy))];
+ const label=(v,msg,color)=>'<text text-anchor="middle" fill="'+color+'" x="'+v[0]+'" y="'+v[1]+'">'+msg+'</text>';
+ const mark=(v,color,r,cls='')=>'<circle cx="'+v[0]+'" cy="'+v[1]+'" r="'+r+'" fill="'+color+'" stroke="#fffefa" stroke-width="2" '+cls+'/>';
+ let content='<circle r="151" fill="#f9faf7" stroke="#899c9c" stroke-width="1.4"/><g stroke="#d7dfdc" stroke-width="1" fill="none"><path d="M-151 0H151 M0-151V151"/><circle r="75.5" stroke-dasharray="3 5"/></g>';
+ if(!plane)content+='<line x1="'+a[0]+'" x2="'+b[0]+'" y1="'+a[1]+'" y2="'+b[1]+'" stroke="#a1acab" stroke-width="1.4" stroke-dasharray="5 4"/>';
+ content+='<polyline points="'+coords.join(' ')+'" stroke="#315269" stroke-width="2.3" fill="none"/>';
+ const close=len(mid,naive)<.04, collapse=len(a,b)<.04;
+ const [dx,dy]=[b[0]-a[0],b[1]-a[1]],w=Math.max(.0001,Math.hypot(dx,dy));
+ const off=[dy*23/w,-dx*23/w];
+ if(!collapse){
+ content+=mark(mid,'#087866',6.7);
+ content+='<path transform="translate('+naive.join(' ')+')" d="M0 -9L9 0L0 9L-9 0Z" stroke="#c6602c" stroke-width="2.3" fill="none"/>';
+ content+=label(move(mid,off[0],off[1]+5),close?'M, N':'M','#087866');
+ if(!close)content+=label(move(naive,-off[0],-off[1]+5),'N','#b45027');
+ }
+ if(collapse)content+=label(move(a,0,-17),'A, B, M, N','#264970');
+ [a,b].forEach((v,i)=>{
+    content+=mark(v,'#34588e',6.6);
+    if(!collapse)content+=label(move(v,(i?1:-1)*dx*21/w,(i?1:-1)*dy*21/w+5),'AB'[i],'#34588e');
+    content+=mark(v,'transparent',12,'class="handle" data-pt="'+i+'" stroke-opacity="0"');
+ });
+ $(key).innerHTML=content;
+ const pref=plane?'k':'p';
+ $(pref+'m').textContent=fmt(mult(project(m),plane?3:1));
+ $(pref+'n').textContent=fmt(mult(project(n),plane?3:1));
+}
+function refresh(){
+ const s=Math.exp(+scale.value),p=mult(X(ends[0]),s),q=mult(X(ends[1]),4);
+ const m=add(normalized(p),normalized(q)),n=add(p,q);
+ for(const key of ['poin','klein'])draw(key,p,q,m,n);
+ $('factor').textContent='s = '+neat(s,3);
+ for(const [id,u] of [['dm',m],['dn',n]])$(id).textContent=[read(p,u),read(q,u)].map(x=>neat(x,5)).join('   ·   ');
+ $('vectors').textContent='p = '+fmt(p)+'　　 q = '+fmt(q);
+ const same=Math.hypot(...add(ends[0],mult(ends[1],-1)))<1e-8;
+ const error=Math.abs(read(p,n)-read(q,n));
+ $('status').textContent=same?'端点重合时，整个区间只有一个点。':error<1e-8?'两条代表向量的洛伦兹范数相等，直接相加也给出中点。':'直接相加的两侧读数相差 '+neat(error,6)+'。';
+}
+function preset(idx){
+ active=idx;ends=states[idx].map(a=>a.slice());scale.value=0;
+ for(const b of document.querySelectorAll('[data-case]'))b.setAttribute('aria-pressed',String(+b.dataset.case===idx));
+ refresh();
+}
+for(const b of document.querySelectorAll('[data-case]'))b.onclick=()=>preset(+b.dataset.case);
+$('reset').onclick=()=>preset(active);
+$('balance').onclick=()=>{scale.value=Math.log(4*(1-norm2(ends[1]))/(1-norm2(ends[0])));refresh()};
+scale.oninput=refresh;
+for(const key of ['poin','klein']){
+ const svg=$(key);
+ svg.onpointerdown=event=>{
+ if(!event.target.hasAttribute('data-pt'))return;
+ drag=+event.target.dataset.pt;svg.setPointerCapture(event.pointerId);
+ };
+ svg.onpointermove=event=>{
+ if(drag===null||!svg.hasPointerCapture(event.pointerId))return;
+ const loc=new DOMPoint(event.clientX,event.clientY).matrixTransform(svg.getScreenCTM().inverse());
+ let point=[loc.x/151,-loc.y/151];
+ const limit=key==='klein'?2*.94/(1+.94**2):.94;
+ if(norm2(point)>limit*limit)point=mult(point,limit/Math.sqrt(norm2(point)));
+ ends[drag]=key==='klein'?back(point):point;refresh();
+ };
+ svg.onlostpointercapture=()=>{drag=null};
+}
+preset(0);
+</script></body></html>
