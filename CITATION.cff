@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the paper and record the exact Git commit used for the proofs."
+message: "Please cite the paper and record the exact Git commit used for the proofs. See AUTHORSHIP_AND_PROVENANCE.md and docs/AI_ATTRIBUTION.md for item-level credit."
 type: software
 title: Hyperbolic Cayley Model
 authors:
@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-6202-5671"
 repository-code: "https://github.com/epistemic-frontier/hyperbolic-cayley-model"
 version: "0.1.0.dev0"
+commit: "c2ddfd18bbfbc58fcdf8dcd1e5768b1fbd615b5c"
 preferred-citation:
   type: unpublished
   authors:

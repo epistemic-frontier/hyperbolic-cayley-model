@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-20",
+  "repository": "https://github.com/epistemic-frontier/hyperbolic-cayley-model",
+  "source_commit": "c2ddfd18bbfbc58fcdf8dcd1e5768b1fbd615b5c",
+  "software_version": "0.1.0.dev0",
+  "bibliographic_credit": {
+    "family-names": "Yuan",
+    "given-names": "Mingli",
+    "orcid": "https://orcid.org/0000-0002-6202-5671"
+  },
+  "source_license": null,
+  "public_paper": {
+    "id": "2612.01745v1",
+    "title": "The Cayley model of arithmetic expression geometry: cyclic readings and integral hyperbolic coordinates",
+    "url": "https://hexagonmath.org/2612.01745v1",
+    "contributor": "Mingli Yuan",
+    "orcid": "https://orcid.org/0000-0002-6202-5671",
+    "paper_license": "CC-BY-4.0",
+    "human_understanding": "all parts",
+    "text_origin": "primarily AI-generated",
+    "declared_tool": "OpenAI Codex",
+    "model": null,
+    "pdf_url": "https://hexagonmath.org/pdf/2612.01745v1",
+    "pdf_file": "2612.01745v1.pdf",
+    "pdf_sha256": "d42232f26d5ce42069b4531229f437415b49773c396638c7c6b769fb9ee0ee48"
+  },
+  "review": {
+    "independent_human_review": "not established by the audited records",
+    "github_review_submissions_checked": [
+      {
+        "url": "https://github.com/epistemic-frontier/hyperbolic-cayley-model/pull/1",
+        "head": "2ac9d3e23f822a3be5b8aaf85fa1aea7f82f2a6f",
+        "merged_at": "2026-12-20T01:56:46Z",
+        "count": 0
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "HC01",
+      "role": "mathematical-design",
+      "question": "Which part of the paper is the geometric starting point?",
+      "result": "The project takes the positive-ray model, coordinate conventions and clockwise quarter-turn from the Cayley program.",
+      "credit": "The paper credits Mingli Yuan with the original construction. OpenAI Codex assisted with cyclic reconstruction, descent, counts, figures and checks.",
+      "boundary": "The paper records human understanding of all parts of that version. This declaration does not extend to later code or every proof.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "900e825e422d644aa8ea8ab37c4a1dc6e12b0670",
+        "bfacce9bdf4f8080ea7e1d70805e29a33a16b239"
+      ],
+      "evidence": [
+        {
+          "path": "sources.json",
+          "sha256": "8e2e082e9614da51dec60b9b33b2acd6cf4a7c63a4d3475f87883ba8c8158fb7"
+        },
+        {
+          "path": "docs/geometry.md",
+          "sha256": "e7610d79832edf224c723413b6abcee737d9beef5da7026ae5c0e5270ce25030"
+        }
+      ],
+      "external_source": "https://hexagonmath.org/2612.01745v1"
+    },
+    {
+      "id": "HC02",
+      "role": "formal-proof",
+      "question": "Where did the 554 proofs originate?",
+      "result": "A jointly extracted and hashed prefix contains the first 490 proofs. The last 64 extend it. Of the first 490, 321 have matching interfaces in the parallel source and seven in the Riemann source.",
+      "credit": "The project credits Codex assistance with proof search and construction. The two upstream source snapshots and the intermediate prefix are retained separately.",
+      "boundary": "For the other 162 prefix labels the comparison yields no same-label source. No invention or individual attribution is inferred.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "bfacce9bdf4f8080ea7e1d70805e29a33a16b239"
+      ],
+      "evidence": [
+        {
+          "path": "sources.json",
+          "sha256": "8e2e082e9614da51dec60b9b33b2acd6cf4a7c63a4d3475f87883ba8c8158fb7"
+        },
+        {
+          "path": "docs/verification.md",
+          "sha256": "17dc8850512887d27b7d30834466740cd84cd7eecb8aa3889ca9e1d2ede0fbf3"
+        },
+        {
+          "path": "proofs/klein-foundations.mm",
+          "sha256": "67b88428138d50289c5ded931799eb96357366411b8fc8900253f4f85e562b5e"
+        },
+        {
+          "path": "proofs/positive-rays.mm",
+          "sha256": "9208d97dff24153ba987316ea38ae1bb1809d06c160bf3f5a9a1978db294ca24"
+        },
+        {
+          "path": "evidence/audit.json",
+          "sha256": "8a8aa0437bc304ad7816ba5fe303bef0feaef6b1c5cb45cc768f9c892dcf9d87"
+        }
+      ]
+    },
+    {
+      "id": "HC03",
+      "role": "lemma-discovery",
+      "question": "Which earlier derivations survive compression?",
+      "result": "Expanding the core gives 199 matching parallel and two matching Riemann label streams under the same interfaces. Among them, ppsepno, ppnegax and ppmraw match their archived replies.",
+      "credit": "The earlier replies retain their source labels. No new Cayley worker receipt has been inferred.",
+      "boundary": "The remaining 127 matching interfaces need further proof history to identify any edits. Equality of local steps leaves the transitive dependencies to be checked separately.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "bfacce9bdf4f8080ea7e1d70805e29a33a16b239"
+      ],
+      "evidence": [
+        {
+          "path": "proofs/klein-foundations.mm",
+          "sha256": "67b88428138d50289c5ded931799eb96357366411b8fc8900253f4f85e562b5e"
+        },
+        {
+          "path": "proofs/klein-metric.mm",
+          "sha256": "eac227e471ece501326856b0b8ea56672ae8b538df37e7249313578221e97046"
+        },
+        {
+          "path": "proofs/disk-correspondence.mm",
+          "sha256": "86b0b444eee28052dd88f602fef986027c9a56262f1f1da758d004482c3d64ed"
+        },
+        {
+          "path": "sources.json",
+          "sha256": "8e2e082e9614da51dec60b9b33b2acd6cf4a7c63a4d3475f87883ba8c8158fb7"
+        }
+      ]
+    },
+    {
+      "id": "HC04",
+      "role": "software",
+      "question": "Which proof unit owns the seven-proof application?",
+      "result": "The entire file is byte-identical to the 8229c2d parallel suffix. Six expanded proofs match the earlier full source exactly. ppkleinmem has the same interface and a different expanded proof.",
+      "credit": "The application header names Mingli Yuan for the construction, the Codex proof team for the formal proofs and OpenAI Codex for assembly and checks. The packaging commit credits Codex.",
+      "boundary": "The optional unit is parallel-postulate 0.1.1.dev0, distinct from the core and the full 0.1.0 distribution. The ppflatne response matches its eight-step proof.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "2ac9d3e23f822a3be5b8aaf85fa1aea7f82f2a6f",
+        "c2ddfd18bbfbc58fcdf8dcd1e5768b1fbd615b5c"
+      ],
+      "evidence": [
+        {
+          "path": "applications/parallel-postulate/README.md",
+          "sha256": "5287664a03bcffe03a3b611f1b2263af662f2de06c5a470eb272ccae61a5108a"
+        },
+        {
+          "path": "applications/parallel-postulate/package.mm",
+          "sha256": "1f0cd67476be0e1e850ca6e6ad7e8340621fa71286b02134d2f7785ac1f34b60"
+        },
+        {
+          "path": "applications/parallel-postulate/pyproject.toml",
+          "sha256": "5692a3a02b007905fdbc5e28bbda040c29b672b668053076b383a82cc124f6a7"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/hyperbolic-cayley-model/pull/1",
+      "external_source": "https://github.com/epistemic-frontier/parallel-postulate/blob/8229c2de111e3b09a40c35c33718595b617fd7e4/variants/Cayley-Parallel-Light.mm",
+      "codex_trailer_at": [
+        "2ac9d3e23f822a3be5b8aaf85fa1aea7f82f2a6f"
+      ]
+    },
+    {
+      "id": "HC05",
+      "role": "review",
+      "question": "How far does the inner/outer note go?",
+      "result": "The note discusses analytic corrections and timelike/spacelike duality and leaves the proposed equivalence open.",
+      "credit": "The Git author field for 1deb9b5 reads Nia Rowan. The record does not resolve the identity or distinguish a person from a tool.",
+      "boundary": "Keep the note separate from verified assertions and peer review.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "1deb9b5b2ef8ecbfe5283bc8f139fad33b54f873"
+      ],
+      "evidence": [
+        {
+          "path": "docs/inner_outer_theory.md",
+          "sha256": "1979423ea9cbeae96928f788a5282ade650377b997e3ce1e4843f78b7dd80826"
+        }
+      ]
+    },
+    {
+      "id": "HC06",
+      "role": "independent-verification",
+      "question": "Which layer was checked?",
+      "result": "The native check and the ProofScaffold audit cover 49,172 proofs including the 554-proof core. The linked consumer adds seven application proofs and a single interface check.",
+      "credit": "The project records Codex assistance with implementation and checks. Verification is by distinct programs. Finite examples and negative tests have a separate scope.",
+      "boundary": "The native core excludes ppindep and rmfinal. Finite examples do not verify the full arithmetic paper.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "bfacce9bdf4f8080ea7e1d70805e29a33a16b239",
+        "2ac9d3e23f822a3be5b8aaf85fa1aea7f82f2a6f"
+      ],
+      "evidence": [
+        {
+          "path": "tools/materialize.py",
+          "sha256": "e753ee44efb5d25fb91432fd433614cc83dabe0072765b192df197a41204819c"
+        },
+        {
+          "path": "tools/audit.py",
+          "sha256": "261d23b3ffde467f9be2bd73f258160e961fa11a54cb902739c9bbc9e9a4ddff"
+        },
+        {
+          "path": "evidence/audit.json",
+          "sha256": "8a8aa0437bc304ad7816ba5fe303bef0feaef6b1c5cb45cc768f9c892dcf9d87"
+        },
+        {
+          "path": "evidence/negative.txt",
+          "sha256": "c0b7d95f4e91ed4563f13af30c996fae8ab68a6f7bc26a8bf9b8c4f1744657bb"
+        },
+        {
+          "path": "tools/check-c.sh",
+          "sha256": "54fd05ed58bd0cfedf9e9abb5271ece6b7d3f4b0ca79e4cabb59ece7abd7f23b"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/hyperbolic-cayley-model/pull/1"
+    }
+  ],
+  "trace": {
+    "core_proofs": 554,
+    "prefix": {
+      "name": "Ray-space.mm",
+      "proofs": 490,
+      "bytes": 654203,
+      "sha256": "042a7cef3721b652eaadb669b20129334596cbebd6154d24fd16abacd6f49b36"
+    },
+    "public_targets": [
+      "hccycle",
+      "hcdiskupper",
+      "hcfour",
+      "hckleinupper",
+      "hcmid",
+      "hcpositive2",
+      "hcquarter",
+      "hcrecover",
+      "hcupper",
+      "ryconformal",
+      "rydim",
+      "ryequal",
+      "rylorentz",
+      "rymid",
+      "ryneutral",
+      "ryneutraliso",
+      "rypoincare",
+      "ryspan",
+      "ryudim",
+      "ryumid"
+    ],
+    "matches": {
+      "prefix-only": 162,
+      "parallel-postulate-same-interface": 321,
+      "riemann-mapping-theorem-same-interface": 7,
+      "added-after-prefix": 64,
+      "byte-identical-suffix": 7
+    },
+    "payload_sha256": "33a5ff96fe9d8a95e7b53f871bbde8ac575206e0782b861c7cdb1235ae9a47b0",
+    "source_pins": {
+      "parallel-postulate": "ce0b6a6e669f4dae51105e7c76a1cd24204f99f1",
+      "riemann-mapping-theorem": "c3660362848399f1b4fc29416e9463430260ca0a"
+    },
+    "host_target_overlap": {
+      "ppsepno": {
+        "original": "parallel-postulate",
+        "match": "different-tokens",
+        "same_interface": true,
+        "source_response": "bce9eab10173af3d330338049292b5587259db000783fc7ab7c5e704699cdc00"
+      },
+      "ppnegax": {
+        "original": "parallel-postulate",
+        "match": "different-tokens",
+        "same_interface": true,
+        "source_response": "ce8fd6f11414b0641beb4e15220cb83b9549e82f81a51f0441302a839d4089a4"
+      },
+      "ppmraw": {
+        "original": "parallel-postulate",
+        "match": "different-tokens",
+        "same_interface": true,
+        "source_response": "01d9cdbf431a5422b7669c801a52416e624e38dfad8fec62acf2dff67fd6167c"
+      },
+      "ppflatne": {
+        "original": "parallel-postulate",
+        "match": "same-tokens",
+        "same_interface": true,
+        "source_response": "3eb873dcea8ab367b5bcfdf8b10ba2d53bc071d3e36fa6656ab334d9c3ef348c"
+      }
+    },
+    "application": {
+      "name": "parallel-postulate",
+      "version": "0.1.1.dev0",
+      "entry": "applications/parallel-postulate/package.mm",
+      "source_commit": "8229c2de111e3b09a40c35c33718595b617fd7e4",
+      "source_file": "variants/Cayley-Parallel-Light.mm",
+      "file_sha256": "1f0cd67476be0e1e850ca6e6ad7e8340621fa71286b02134d2f7785ac1f34b60",
+      "payload_sha256": "79896d7107f738ff13249e3ce100e975691a563fa19894a1212949d229e81486",
+      "labels": {
+        "ppflatge": {
+          "original_module": "proofs/flat.mm",
+          "statement_sha256": "f8ab753782c0282247b4f97fa5ec4b3a155c20789b5e1d212b782ad27ecc32a1",
+          "suffix_tokens_sha256": "e709cab6e766471b74f81b8c626eaa2f3e1dcd0eb889fbfbc0f851a97ccacb71",
+          "normal_tokens_sha256": "e709cab6e766471b74f81b8c626eaa2f3e1dcd0eb889fbfbc0f851a97ccacb71"
+        },
+        "ppflatboth": {
+          "original_module": "proofs/flat.mm",
+          "statement_sha256": "936fed1b508c795c1997c2472a869052456b61a21bd3532640fc7ba14adb418c",
+          "suffix_tokens_sha256": "5a3eea176ba93fa11182f149205a88346314904fdfcaf690bc9ef836492eb9a7",
+          "normal_tokens_sha256": "e8953d365b4c37cb4d45203cad81dea1a16c6d7dc5fffb076b90a70bdfd288ac"
+        },
+        "ppflatin": {
+          "original_module": "proofs/flat.mm",
+          "statement_sha256": "8042fbf589978dd9b1ca4b740ffdad955f389974218a79952a42e2f75e3c0428",
+          "suffix_tokens_sha256": "a54d378f1acf2bbfe2111a9e57dd107dbe891836aaa083f285338579ee0916d1",
+          "normal_tokens_sha256": "d7b027a20be990b764ecfadaf31c6fd7951eb92cdbd4f0531cece4c4a2dc8ce7"
+        },
+        "ppflatne": {
+          "original_module": "proofs/flat.mm",
+          "statement_sha256": "de0835d75c69dc88c469c70ce1a69e6098007495908ffd4f5ea3a1e9cfbee6d9",
+          "suffix_tokens_sha256": "e5c90477c8c2ef37cb267a7a2b867881f8420a468177d2d39dd780ddba4d7900",
+          "normal_tokens_sha256": "e5c90477c8c2ef37cb267a7a2b867881f8420a468177d2d39dd780ddba4d7900"
+        },
+        "ppkleinmem": {
+          "original_module": "proofs/total.mm",
+          "statement_sha256": "884a2bb7b45e0bbd0a176ad45e8b0aabc00108362323485b8a573c0720feb058",
+          "suffix_tokens_sha256": "5e9271b428710b2c770dbac52dc8d54b9e74519fac9fa9450e8e8a80f8792a7c",
+          "normal_tokens_sha256": "b780032d0e39afbd48ac4cb6d73ad793156e73d852e9b79b37f293d5b94db92c"
+        },
+        "ppnegative": {
+          "original_module": "proofs/total.mm",
+          "statement_sha256": "35539ea4a0fc58a588168a965695da1803b3663dd5aed39dfac512201411e3ff",
+          "suffix_tokens_sha256": "7c216d94fe2a06731e52864cda03bc80390685cfb99aaa9d845150620d641644",
+          "normal_tokens_sha256": "307f67553a089dda5157d2db5735ad27cc61475f7ad216f9bbb06b54ed51f2d1"
+        },
+        "ppindep": {
+          "original_module": "proofs/total.mm",
+          "statement_sha256": "0707740f786413ae26571e396be118e345da3ca6c0c70b94ede3328c68b3cb3f",
+          "suffix_tokens_sha256": "3eb993d7c4216146f74e53a9404289512cdaaea548a7aa0f814745d36d8c94ec",
+          "normal_tokens_sha256": "3eb993d7c4216146f74e53a9404289512cdaaea548a7aa0f814745d36d8c94ec"
+        }
+      },
+      "endpoint_closure": 345
+    },
+    "expanded_comparison": {
+      "counts": {
+        "core/unmatched/no-same-label": 226,
+        "core/parallel-postulate/exact-expanded-RPN": 199,
+        "core/parallel-postulate/interface-only": 122,
+        "core/riemann-mapping-theorem/exact-expanded-RPN": 2,
+        "core/riemann-mapping-theorem/interface-only": 5,
+        "application/parallel-postulate/exact-expanded-RPN": 6,
+        "application/parallel-postulate/interface-only": 1
+      },
+      "receipt_matches": {
+        "ppsepno": "exact-expanded-RPN",
+        "ppnegax": "exact-expanded-RPN",
+        "ppmraw": "exact-expanded-RPN",
+        "ppflatne": "exact-expanded-RPN"
+      }
+    }
+  },
+  "preparation": {
+    "date": "2026-12-20",
+    "tool": "OpenAI Codex",
+    "model": null,
+    "scope": "candidate citation, contribution records, artifact comparison and local checks"
+  },
+  "replay_inputs": {
+    "paper": {
+      "url": "https://hexagonmath.org/2612.01745v1",
+      "sections": [
+        "2.1",
+        "2.2",
+        "2.3"
+      ]
+    },
+    "set.mm": {
+      "repo": "metamath/set.mm",
+      "commit": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20",
+      "blob": "542af2fc3b93e3d0b54be42cf1ee4a41a1fc7b85",
+      "sha256": "32a75a33dc781e89c03878a0965294b71a408a632d3dfc958e435f27deaa1767",
+      "proofs": 48618,
+      "axioms": 3090,
+      "payload_sha256": "0bb0d48597ef21fe52ee35ff4ffe571247a184d84060e8fac7698a76ad417153"
+    },
+    "metamath-exe": {
+      "repo": "metamath/metamath-exe",
+      "commit": "580b4bd5ae6f2a0d746398b0033cddccba1b418b"
+    },
+    "proof-scaffold": {
+      "repo": "epistemic-frontier/proof-scaffold",
+      "version": "0.1.0",
+      "commit": "e1a59c2d5e677a918efcdc25993114df4a018fbd"
+    },
+    "origins": {
+      "parallel-postulate": "ce0b6a6e669f4dae51105e7c76a1cd24204f99f1",
+      "riemann-mapping-theorem": "c3660362848399f1b4fc29416e9463430260ca0a"
+    },
+    "ray-space": {
+      "name": "Ray-space.mm",
+      "proofs": 490,
+      "bytes": 654203,
+      "sha256": "042a7cef3721b652eaadb669b20129334596cbebd6154d24fd16abacd6f49b36"
+    },
+    "project": {
+      "bytes": 849759,
+      "sha256": "47f8ab13961263ec998c3ebc577a9dcef8764cc07e2f7e35580199aae8941559",
+      "proofs": 554,
+      "new_axioms": 0,
+      "combined_proofs": 49172,
+      "payload_sha256": "33a5ff96fe9d8a95e7b53f871bbde8ac575206e0782b861c7cdb1235ae9a47b0"
+    }
+  }
+}

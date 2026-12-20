@@ -2,6 +2,8 @@
 
 [English](README.md) · [正射线几何的推导](docs/geometry.zh-CN.md) · [验证说明](docs/verification.md) · [证明入口](package.mm)
 
+[引用](CITATION.cff) · [署名与来源](AUTHORSHIP_AND_PROVENANCE.md) · [逐项 AI 贡献](docs/AI_ATTRIBUTION.md)
+
 [平行公设应用包](applications/parallel-postulate/README.md)另含七条证明，按需安装。几何核心仍为 554 条。
 
 从中心走一步，依次旋转四次，为什么会读到 $-1,3,7,3$？
