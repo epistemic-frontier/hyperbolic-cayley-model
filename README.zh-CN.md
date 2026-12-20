@@ -2,6 +2,8 @@
 
 [English](README.md) · [正射线几何的推导](docs/geometry.zh-CN.md) · [验证说明](docs/verification.md) · [证明入口](package.mm)
 
+[平行公设应用包](applications/parallel-postulate/README.md)另含七条证明，按需安装。几何核心仍为 554 条。
+
 从中心走一步，依次旋转四次，为什么会读到 $-1,3,7,3$？
 
 ![同一棵树的 53 个点，左为共形圆盘，右为 Klein 圆盘。两个橙色点的读数都是 3。](docs/charts.svg)

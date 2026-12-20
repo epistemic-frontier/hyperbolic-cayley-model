@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parallel-postulate"
+version = "0.1.1.dev0"
+description = "Two models for the parallel postulate using the shared Cayley package"
+requires-python = ">=3.11"
+dependencies = ["proof-scaffold==0.1.0"]
+
+[project.urls]
+Repository = "https://github.com/epistemic-frontier/hyperbolic-cayley-model"
+Documentation = "https://github.com/epistemic-frontier/parallel-postulate"
+
+[tool.skfd]
+entry = "package.mm"
+build-dependencies = ["setmm", "hyperbolic-cayley-model"]
+
+[tool.skfd.dependency-sha256]
+setmm = "0bb0d48597ef21fe52ee35ff4ffe571247a184d84060e8fac7698a76ad417153"
+hyperbolic-cayley-model = "33a5ff96fe9d8a95e7b53f871bbde8ac575206e0782b861c7cdb1235ae9a47b0"
+
+[tool.setuptools]
+packages = ["parallel_postulate"]
+package-dir = { "parallel_postulate" = "." }
+include-package-data = false
+
+[tool.setuptools.package-data]
+parallel_postulate = ["pyproject.toml", "package.mm"]

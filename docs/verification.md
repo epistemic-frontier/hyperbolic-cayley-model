@@ -100,9 +100,13 @@ contains that entire prefix within the flattened extension.
 A new proof unit can declare both `setmm` and `hyperbolic-cayley-model`
 as build dependencies. For an existing database first remove any overlapping
 declarations and compare hypotheses, conclusions and distinct-variable
-conditions of each reused assertion. Both original theorem projects still
-contain overlapping labels. No downstream migration is part of this snapshot.
-Neither final theorem, `ppindep` or `rmfinal`, enters this database.
+conditions of each reused assertion. The original full projects contain overlapping labels.
+The core exports neither `ppindep` nor `rmfinal`. The optional
+[parallel-postulate unit](../applications/parallel-postulate/README.md)
+imports the foundation and the core and exports `ppindep`. Its seven proofs
+are excluded from the core entry and wheel. Install this unit separately
+to verify 49,179 proofs with the same 3,090 axiom or syntax statements.
+Keep the full legacy proof corpus and the optional unit in separate builds.
 
 ## Reproducing the pictures
 
