@@ -2,6 +2,8 @@
 
 [中文](README.zh-CN.md) · [Mathematics](docs/geometry.md) · [Verification](docs/verification.md) · [Metamath entry](package.mm)
 
+The [parallel-postulate application](applications/parallel-postulate/README.md) adds seven proofs in a separately installed unit. The core remains at 554 proofs.
+
 The two orange vertices have the same scalar reading **3** and the same
 height **3**. They are distinct points. The next reading is **7** at one
 and **−1** at the other. Both disk pictures come from the same 53 rays.
